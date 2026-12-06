@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "493455377713",
+    "firebase_url": "https://labmap-sync-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "labmap-sync",
+    "storage_bucket": "labmap-sync.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493455377713:android:c602b563c1a6fa96695c10",
+        "android_client_info": {
+          "package_name": "com.example.labmap_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAd2_JRQe9r7ywJdarwUcQ2TXox9iEEkbE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

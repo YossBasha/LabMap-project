@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "LabMap-project"
+rootProject.name = "LabMap"
 include(":app")
  
