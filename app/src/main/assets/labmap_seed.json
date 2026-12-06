@@ -1,0 +1,1760 @@
+{
+ "version": 1,
+ "rooms": [
+  {
+   "id": "hall_1",
+   "name": "Hall 1",
+   "floor": 0,
+   "subtitle": "120 Seats • General Lectures",
+   "available": true
+  },
+  {
+   "id": "hall_2",
+   "name": "Hall 2",
+   "floor": 0,
+   "subtitle": "100 Seats • General Lectures",
+   "available": true
+  },
+  {
+   "id": "hall_3",
+   "name": "Hall 3",
+   "floor": 0,
+   "subtitle": "150 Seats • Large Lectures",
+   "available": true
+  },
+  {
+   "id": "auditorium_1",
+   "name": "Auditorium 1",
+   "floor": 0,
+   "subtitle": "300 Seats • Main Events",
+   "available": true
+  },
+  {
+   "id": "lab_a",
+   "name": "Lab A",
+   "floor": 1,
+   "subtitle": "30 Workstations • General CS",
+   "available": true
+  },
+  {
+   "id": "lab_1",
+   "name": "Lab 1",
+   "floor": 1,
+   "subtitle": "25 Workstations • General Lab",
+   "available": true
+  },
+  {
+   "id": "lab_2",
+   "name": "Lab 2",
+   "floor": 1,
+   "subtitle": "30 Workstations • Linux & Networking",
+   "available": true
+  },
+  {
+   "id": "auditorium_2",
+   "name": "Auditorium 2",
+   "floor": 2,
+   "subtitle": "200 Seats • Multimedia",
+   "available": true
+  },
+  {
+   "id": "lab_b",
+   "name": "Lab B",
+   "floor": 2,
+   "subtitle": "30 Workstations • AI & Data Science",
+   "available": true
+  },
+  {
+   "id": "lab_3",
+   "name": "Lab 3",
+   "floor": 2,
+   "subtitle": "28 Workstations • General Lab",
+   "available": true
+  },
+  {
+   "id": "lab_4",
+   "name": "Lab 4",
+   "floor": 2,
+   "subtitle": "30 Workstations • Software Eng.",
+   "available": true
+  },
+  {
+   "id": "auditorium_3",
+   "name": "Auditorium 3",
+   "floor": 3,
+   "subtitle": "250 Seats • Large Lectures",
+   "available": true
+  },
+  {
+   "id": "lab_c",
+   "name": "Lab C",
+   "floor": 3,
+   "subtitle": "32 Workstations • High Performance",
+   "available": true
+  },
+  {
+   "id": "lab_5",
+   "name": "Lab 5",
+   "floor": 3,
+   "subtitle": "30 Workstations • Cybersecurity",
+   "available": true
+  },
+  {
+   "id": "lab_6",
+   "name": "Lab 6",
+   "floor": 3,
+   "subtitle": "25 Workstations • General Lab",
+   "available": true
+  },
+  {
+   "id": "lab_d",
+   "name": "Lab D",
+   "floor": 4,
+   "subtitle": "30 Workstations • Embedded Systems",
+   "available": true
+  },
+  {
+   "id": "lab_7",
+   "name": "Lab 7",
+   "floor": 4,
+   "subtitle": "28 Workstations • Robotics & IoT",
+   "available": true
+  },
+  {
+   "id": "lab_8",
+   "name": "Lab 8",
+   "floor": 4,
+   "subtitle": "25 Workstations • General Lab",
+   "available": true
+  }
+ ],
+ "instructorAccounts": [
+  {
+   "id": "ADM01",
+   "email": "admin@fci.kfs.edu.eg",
+   "name": "Dept. Head Admin",
+   "role": "Admin"
+  },
+  {
+   "id": "INS01",
+   "email": "instructor.acc_example@fci.kfs.edu.eg",
+   "name": "Dr. Sarah Johnson",
+   "role": "Professor"
+  },
+  {
+   "id": "INS02",
+   "email": "sarah.j@fci.kfs.edu.eg",
+   "name": "Eng. Sarah Johnson",
+   "role": "Teaching Assistant"
+  },
+  {
+   "id": "P01",
+   "email": "reda.mabrouk@labmap.edu",
+   "name": "أ.م.د/ رضا مبروك",
+   "role": "Professor"
+  },
+  {
+   "id": "P02",
+   "email": "adel.ata@labmap.edu",
+   "name": "د/ عادل عطا",
+   "role": "Professor"
+  },
+  {
+   "id": "P03",
+   "email": "osama.abusada@labmap.edu",
+   "name": "أ.د/ أسامة أبوسعدة",
+   "role": "Professor"
+  },
+  {
+   "id": "P04",
+   "email": "enrab@labmap.edu",
+   "name": "د/ انراب",
+   "role": "Professor"
+  },
+  {
+   "id": "P05",
+   "email": "osama.elagamy@labmap.edu",
+   "name": "أ.د/ أسامة العجمي",
+   "role": "Professor"
+  },
+  {
+   "id": "P06",
+   "email": "mostafa.elbar@labmap.edu",
+   "name": "د/ مصطفى البار",
+   "role": "Professor"
+  },
+  {
+   "id": "P07",
+   "email": "mohamed.attia@labmap.edu",
+   "name": "د/ محمد عطية",
+   "role": "Professor"
+  },
+  {
+   "id": "P08",
+   "email": "moatasem.darar@labmap.edu",
+   "name": "د/ معتصم درار",
+   "role": "Professor"
+  },
+  {
+   "id": "P09",
+   "email": "alaa.ellagany@labmap.edu",
+   "name": "أ.م.د/ علاء اللقاني",
+   "role": "Professor"
+  },
+  {
+   "id": "P10",
+   "email": "mai.ramadan@labmap.edu",
+   "name": "أ.م.د/ مي رمضان",
+   "role": "Professor"
+  },
+  {
+   "id": "TA01",
+   "email": "safa@labmap.edu",
+   "name": "م/ صفاء",
+   "role": "Teaching Assistant"
+  },
+  {
+   "id": "TA02",
+   "email": "amal.magdy@labmap.edu",
+   "name": "م/ أمل مجدي",
+   "role": "Teaching Assistant"
+  },
+  {
+   "id": "TA03",
+   "email": "asmaa@labmap.edu",
+   "name": "م/ أسماء",
+   "role": "Teaching Assistant"
+  },
+  {
+   "id": "TA04",
+   "email": "mohamed.samy@labmap.edu",
+   "name": "م/ محمد سامي",
+   "role": "Teaching Assistant"
+  },
+  {
+   "id": "TA05",
+   "email": "nada.nassef@labmap.edu",
+   "name": "م/ ندى ناصف",
+   "role": "Teaching Assistant"
+  },
+  {
+   "id": "TA06",
+   "email": "ansam.hamdy@labmap.edu",
+   "name": "م/ أنسام حمدي",
+   "role": "Teaching Assistant"
+  },
+  {
+   "id": "TA07",
+   "email": "manar.elhosseiny@labmap.edu",
+   "name": "م/ منار الحسيني",
+   "role": "Teaching Assistant"
+  },
+  {
+   "id": "TA08",
+   "email": "maram@labmap.edu",
+   "name": "م/ مرام",
+   "role": "Teaching Assistant"
+  },
+  {
+   "id": "TA09",
+   "email": "heba.elrahman@labmap.edu",
+   "name": "م/ هبه الرحمن",
+   "role": "Teaching Assistant"
+  },
+  {
+   "id": "TA10",
+   "email": "rawan.ali@labmap.edu",
+   "name": "م/ روان علي",
+   "role": "Teaching Assistant"
+  },
+  {
+   "id": "TA11",
+   "email": "abdullah.rashwan@labmap.edu",
+   "name": "م/ عبدالله رشوان",
+   "role": "Teaching Assistant"
+  },
+  {
+   "id": "TA12",
+   "email": "hadeel.farag@labmap.edu",
+   "name": "م/ هديل فرج",
+   "role": "Teaching Assistant"
+  },
+  {
+   "id": "TA13",
+   "email": "fatma.shawky@labmap.edu",
+   "name": "م/ فاطمة شوقي",
+   "role": "Teaching Assistant"
+  },
+  {
+   "id": "TA14",
+   "email": "sama.torky@labmap.edu",
+   "name": "م/ سما تركي",
+   "role": "Teaching Assistant"
+  },
+  {
+   "id": "TA15",
+   "email": "alaa.sahsah@labmap.edu",
+   "name": "م/ آلاء صحصاح",
+   "role": "Teaching Assistant"
+  },
+  {
+   "id": "TA16",
+   "email": "ibrahim.mohamed@labmap.edu",
+   "name": "م/ إبراهيم محمد",
+   "role": "Teaching Assistant"
+  }
+ ],
+ "timetable": [
+  {
+   "track": "Y2",
+   "day": 0,
+   "slot": 0,
+   "room": "Lab 4",
+   "course": "Computer Architecture",
+   "sessionType": "Sec 1 IT",
+   "instructorName": "Eng. Sarah Johnson",
+   "instructorEmail": "sarah.j@fci.kfs.edu.eg"
+  },
+  {
+   "track": "Y2",
+   "day": 1,
+   "slot": 1,
+   "room": "Hall 3",
+   "course": "Operational Research",
+   "sessionType": "All IT",
+   "instructorName": "Eng. Sarah Johnson",
+   "instructorEmail": "sarah.j@fci.kfs.edu.eg"
+  },
+  {
+   "track": "Y2",
+   "day": 2,
+   "slot": 0,
+   "room": "Hall 1",
+   "course": "Computer Architecture",
+   "sessionType": "Sec 2 IT",
+   "instructorName": "Eng. Sarah Johnson",
+   "instructorEmail": "sarah.j@fci.kfs.edu.eg"
+  },
+  {
+   "track": "Bio",
+   "day": 0,
+   "slot": 0,
+   "room": "Lab 2",
+   "course": "نظم دعم القرار",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ صفاء",
+   "instructorEmail": "safa@labmap.edu"
+  },
+  {
+   "track": "Bio",
+   "day": 0,
+   "slot": 1,
+   "room": "Lab A",
+   "course": "تحليل وتصميم النظم",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ أمل مجدي",
+   "instructorEmail": "amal.magdy@labmap.edu"
+  },
+  {
+   "track": "Bio",
+   "day": 0,
+   "slot": 2,
+   "room": "Hall 1",
+   "course": "التمثيل المرئي للمعلومات الطبية",
+   "sessionType": "Lecture",
+   "instructorName": "أ.م.د/ رضا مبروك",
+   "instructorEmail": "reda.mabrouk@labmap.edu"
+  },
+  {
+   "track": "Bio",
+   "day": 0,
+   "slot": 3,
+   "room": "Hall 1",
+   "course": "التمثيل المرئي للمعلومات الطبية",
+   "sessionType": "Lecture",
+   "instructorName": "أ.م.د/ رضا مبروك",
+   "instructorEmail": "reda.mabrouk@labmap.edu"
+  },
+  {
+   "track": "Bio",
+   "day": 2,
+   "slot": 0,
+   "room": "Lab 2",
+   "course": "تحليل وتصميم الخوارزميات",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ أسماء",
+   "instructorEmail": "asmaa@labmap.edu"
+  },
+  {
+   "track": "Bio",
+   "day": 2,
+   "slot": 1,
+   "room": "Auditorium 2",
+   "course": "تحليل عددي",
+   "sessionType": "Sec 1",
+   "instructorName": "د/ عادل عطا",
+   "instructorEmail": "adel.ata@labmap.edu"
+  },
+  {
+   "track": "Bio",
+   "day": 3,
+   "slot": 0,
+   "room": "Hall 2",
+   "course": "تحليل عددي",
+   "sessionType": "Lecture",
+   "instructorName": "أ.د/ أسامة أبوسعدة",
+   "instructorEmail": "osama.abusada@labmap.edu"
+  },
+  {
+   "track": "Bio",
+   "day": 3,
+   "slot": 1,
+   "room": "Hall 1",
+   "course": "شبكات الحاسب",
+   "sessionType": "Lecture",
+   "instructorName": "د/ انراب",
+   "instructorEmail": "enrab@labmap.edu"
+  },
+  {
+   "track": "Bio",
+   "day": 3,
+   "slot": 2,
+   "room": "Hall 1",
+   "course": "المعلوماتية الحيوية الهيكلية",
+   "sessionType": "Lecture",
+   "instructorName": "أ.د/ أسامة العجمي",
+   "instructorEmail": "osama.elagamy@labmap.edu"
+  },
+  {
+   "track": "Bio",
+   "day": 3,
+   "slot": 3,
+   "room": "Lab 3",
+   "course": "شبكات الحاسب",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ محمد سامي",
+   "instructorEmail": "mohamed.samy@labmap.edu"
+  },
+  {
+   "track": "Bio",
+   "day": 4,
+   "slot": 0,
+   "room": "Hall 1",
+   "course": "تحليل وتصميم الخوارزميات",
+   "sessionType": "Lecture",
+   "instructorName": "د/ مصطفى البار",
+   "instructorEmail": "mostafa.elbar@labmap.edu"
+  },
+  {
+   "track": "Bio",
+   "day": 4,
+   "slot": 1,
+   "room": "Lab A",
+   "course": "التمثيل المرئي للمعلومات الطبية",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ ندى ناصف",
+   "instructorEmail": "nada.nassef@labmap.edu"
+  },
+  {
+   "track": "Bio",
+   "day": 4,
+   "slot": 3,
+   "room": "Hall 1",
+   "course": "تحليل وتصميم النظم",
+   "sessionType": "Lecture",
+   "instructorName": "د/ محمد عطية / د/ معتصم درار",
+   "instructorEmail": "mohamed.attia@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 0,
+   "slot": 0,
+   "room": "Lab D",
+   "course": "شبكات الحاسب",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ أنسام حمدي",
+   "instructorEmail": "ansam.hamdy@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 0,
+   "slot": 0,
+   "room": "Hall 3",
+   "course": "تحليل عددي",
+   "sessionType": "Sec 2-3",
+   "instructorName": "د/ عادل عطا",
+   "instructorEmail": "adel.ata@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 0,
+   "slot": 0,
+   "room": "Lab C",
+   "course": "معماريات الحاسب",
+   "sessionType": "Sec 4",
+   "instructorName": "م/ هبه الرحمن",
+   "instructorEmail": "heba.elrahman@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 0,
+   "slot": 0,
+   "room": "Lab 7",
+   "course": "الرسم بالحاسب",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ هبه الرحمن",
+   "instructorEmail": "heba.elrahman@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 0,
+   "slot": 1,
+   "room": "Auditorium 2",
+   "course": "هندسة البرمجيات",
+   "sessionType": "Lecture",
+   "instructorName": "أ.م.د/ رضا مبروك / د/ محمد عطية",
+   "instructorEmail": "reda.mabrouk@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 0,
+   "slot": 2,
+   "room": "Lab 4",
+   "course": "هندسة البرمجيات",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ منار الحسيني",
+   "instructorEmail": "manar.elhosseiny@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 0,
+   "slot": 2,
+   "room": "Lab D",
+   "course": "معماريات الحاسب",
+   "sessionType": "Sec 2",
+   "instructorName": "م/ مرام",
+   "instructorEmail": "maram@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 0,
+   "slot": 3,
+   "room": "Hall 3",
+   "course": "بحوث عمليات",
+   "sessionType": "Sec 1-4",
+   "instructorName": "م/ روان علي",
+   "instructorEmail": "rawan.ali@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 1,
+   "slot": 1,
+   "room": "Lab 1",
+   "course": "هندسة البرمجيات",
+   "sessionType": "Sec 2",
+   "instructorName": "م/ عبدالله رشوان",
+   "instructorEmail": "abdullah.rashwan@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 1,
+   "slot": 1,
+   "room": "Lab 8",
+   "course": "معماريات الحاسب",
+   "sessionType": "Sec 3",
+   "instructorName": "م/ هبه الرحمن",
+   "instructorEmail": "heba.elrahman@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 1,
+   "slot": 1,
+   "room": "Lab 3",
+   "course": "شبكات الحاسب",
+   "sessionType": "Sec 4",
+   "instructorName": "م/ هديل فرج",
+   "instructorEmail": "hadeel.farag@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 1,
+   "slot": 2,
+   "room": "Auditorium 1",
+   "course": "الرسم بالحاسب",
+   "sessionType": "Lecture",
+   "instructorName": "أ.م.د/ علاء اللقاني",
+   "instructorEmail": "alaa.ellagany@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 1,
+   "slot": 3,
+   "room": "Lab 3",
+   "course": "شبكات الحاسب",
+   "sessionType": "Sec 2",
+   "instructorName": "م/ محمد سامي",
+   "instructorEmail": "mohamed.samy@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 2,
+   "slot": 0,
+   "room": "Auditorium 2",
+   "course": "تحليل عددي",
+   "sessionType": "Sec 1",
+   "instructorName": "د/ عادل عطا",
+   "instructorEmail": "adel.ata@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 2,
+   "slot": 0,
+   "room": "Lab C",
+   "course": "شبكات الحاسب",
+   "sessionType": "Sec 3",
+   "instructorName": "م/ أنسام حمدي",
+   "instructorEmail": "ansam.hamdy@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 2,
+   "slot": 0,
+   "room": "Lab 1",
+   "course": "هندسة البرمجيات",
+   "sessionType": "Sec 3",
+   "instructorName": "م/ عبدالله رشوان",
+   "instructorEmail": "abdullah.rashwan@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 2,
+   "slot": 1,
+   "room": "Auditorium 2",
+   "course": "تحليل عددي",
+   "sessionType": "Lecture",
+   "instructorName": "د/ عادل عطا",
+   "instructorEmail": "adel.ata@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 2,
+   "slot": 3,
+   "room": "Lab B",
+   "course": "معماريات الحاسب",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ هبه الرحمن",
+   "instructorEmail": "heba.elrahman@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 2,
+   "slot": 3,
+   "room": "Lab 2",
+   "course": "الرسم بالحاسب",
+   "sessionType": "Sec 2",
+   "instructorName": "م/ صفاء",
+   "instructorEmail": "safa@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 3,
+   "slot": 0,
+   "room": "Auditorium 3",
+   "course": "شبكات الحاسب",
+   "sessionType": "Lecture",
+   "instructorName": "د/ انراب",
+   "instructorEmail": "enrab@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 3,
+   "slot": 1,
+   "room": "Auditorium 2",
+   "course": "معماريات الحاسب",
+   "sessionType": "Lecture",
+   "instructorName": "د/ مصطفى البار",
+   "instructorEmail": "mostafa.elbar@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 3,
+   "slot": 2,
+   "room": "Lab A",
+   "course": "هندسة البرمجيات",
+   "sessionType": "Sec 4",
+   "instructorName": "م/ منار الحسيني",
+   "instructorEmail": "manar.elhosseiny@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 3,
+   "slot": 2,
+   "room": "Lab 7",
+   "course": "الرسم بالحاسب",
+   "sessionType": "Sec 3",
+   "instructorName": "م/ هبه الرحمن",
+   "instructorEmail": "heba.elrahman@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 3,
+   "slot": 2,
+   "room": "Lab B",
+   "course": "الرسم بالحاسب",
+   "sessionType": "Sec 4",
+   "instructorName": "م/ صفاء",
+   "instructorEmail": "safa@labmap.edu"
+  },
+  {
+   "track": "CS",
+   "day": 3,
+   "slot": 3,
+   "room": "Auditorium 3",
+   "course": "بحوث عمليات",
+   "sessionType": "Lecture",
+   "instructorName": "د/ مصطفى البار",
+   "instructorEmail": "mostafa.elbar@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 0,
+   "slot": 0,
+   "room": "Lab 4",
+   "course": "معماريات الحاسب",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ مرام",
+   "instructorEmail": "maram@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 0,
+   "slot": 0,
+   "room": "Lab 6",
+   "course": "مقدمة في تكنولوجيا الوسائط المتعددة",
+   "sessionType": "Sec 2",
+   "instructorName": "م/ أسماء",
+   "instructorEmail": "asmaa@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 0,
+   "slot": 0,
+   "room": "Lab 1",
+   "course": "الهواتف الذكية",
+   "sessionType": "Sec 3",
+   "instructorName": "م/ فاطمة شوقي",
+   "instructorEmail": "fatma.shawky@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 0,
+   "slot": 1,
+   "room": "Auditorium 2",
+   "course": "هندسة البرمجيات",
+   "sessionType": "Lecture",
+   "instructorName": "أ.م.د/ رضا مبروك / د/ محمد عطية",
+   "instructorEmail": "reda.mabrouk@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 0,
+   "slot": 2,
+   "room": "Auditorium 3",
+   "course": "مقدمة في تكنولوجيا الوسائط المتعددة",
+   "sessionType": "Lecture",
+   "instructorName": "أ.م.د/ مي رمضان",
+   "instructorEmail": "mai.ramadan@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 0,
+   "slot": 3,
+   "room": "Lab 3",
+   "course": "معماريات الحاسب",
+   "sessionType": "Sec 3",
+   "instructorName": "م/ مرام",
+   "instructorEmail": "maram@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 1,
+   "slot": 0,
+   "room": "Hall 1",
+   "course": "الهواتف الذكية",
+   "sessionType": "Lecture",
+   "instructorName": "د/ انراب",
+   "instructorEmail": "enrab@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 1,
+   "slot": 1,
+   "room": "Hall 1",
+   "course": "بحوث عمليات",
+   "sessionType": "Sec 1-3",
+   "instructorName": "م/ مرام",
+   "instructorEmail": "maram@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 1,
+   "slot": 2,
+   "room": "Lab C",
+   "course": "شبكات الحاسب",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ أنسام حمدي",
+   "instructorEmail": "ansam.hamdy@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 1,
+   "slot": 2,
+   "room": "Lab B",
+   "course": "الهواتف الذكية",
+   "sessionType": "Sec 2",
+   "instructorName": "م/ فاطمة شوقي",
+   "instructorEmail": "fatma.shawky@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 2,
+   "slot": 0,
+   "room": "Lab 7",
+   "course": "الهواتف الذكية",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ فاطمة شوقي",
+   "instructorEmail": "fatma.shawky@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 2,
+   "slot": 0,
+   "room": "Lab D",
+   "course": "معماريات الحاسب",
+   "sessionType": "Sec 2",
+   "instructorName": "م/ مرام",
+   "instructorEmail": "maram@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 2,
+   "slot": 0,
+   "room": "Lab 3",
+   "course": "مقدمة في تكنولوجيا الوسائط المتعددة",
+   "sessionType": "Sec 3",
+   "instructorName": "م/ محمد سامي",
+   "instructorEmail": "mohamed.samy@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 2,
+   "slot": 1,
+   "room": "Lab B",
+   "course": "هندسة البرمجيات",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ منار الحسيني",
+   "instructorEmail": "manar.elhosseiny@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 2,
+   "slot": 1,
+   "room": "Lab D",
+   "course": "شبكات الحاسب",
+   "sessionType": "Sec 2",
+   "instructorName": "م/ أنسام حمدي",
+   "instructorEmail": "ansam.hamdy@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 2,
+   "slot": 1,
+   "room": "Lab 1",
+   "course": "هندسة البرمجيات",
+   "sessionType": "Sec 3",
+   "instructorName": "م/ عبدالله رشوان",
+   "instructorEmail": "abdullah.rashwan@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 3,
+   "slot": 0,
+   "room": "Auditorium 3",
+   "course": "شبكات الحاسب",
+   "sessionType": "Lecture",
+   "instructorName": "د/ انراب",
+   "instructorEmail": "enrab@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 3,
+   "slot": 1,
+   "room": "Auditorium 2",
+   "course": "معماريات الحاسب",
+   "sessionType": "Lecture",
+   "instructorName": "د/ مصطفى البار",
+   "instructorEmail": "mostafa.elbar@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 3,
+   "slot": 2,
+   "room": "Lab 6",
+   "course": "شبكات الحاسب",
+   "sessionType": "Sec 3",
+   "instructorName": "م/ أنسام حمدي",
+   "instructorEmail": "ansam.hamdy@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 3,
+   "slot": 2,
+   "room": "Lab 6",
+   "course": "مقدمة في تكنولوجيا الوسائط المتعددة",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ أسماء",
+   "instructorEmail": "asmaa@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 3,
+   "slot": 2,
+   "room": "Lab C",
+   "course": "هندسة البرمجيات",
+   "sessionType": "Sec 2",
+   "instructorName": "م/ منار الحسيني",
+   "instructorEmail": "manar.elhosseiny@labmap.edu"
+  },
+  {
+   "track": "IT",
+   "day": 3,
+   "slot": 3,
+   "room": "Auditorium 3",
+   "course": "بحوث عمليات",
+   "sessionType": "Lecture",
+   "instructorName": "د/ مصطفى البار",
+   "instructorEmail": "mostafa.elbar@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 0,
+   "slot": 0,
+   "room": "Lab A",
+   "course": "تخطيط موارد الشركات",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ سما تركي",
+   "instructorEmail": "sama.torky@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 0,
+   "slot": 0,
+   "room": "Lab 5",
+   "course": "هندسة البرمجيات",
+   "sessionType": "Sec 2",
+   "instructorName": "م/ منار الحسيني",
+   "instructorEmail": "manar.elhosseiny@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 0,
+   "slot": 1,
+   "room": "Auditorium 2",
+   "course": "هندسة البرمجيات",
+   "sessionType": "Lecture",
+   "instructorName": "أ.م.د/ رضا مبروك / د/ محمد عطية",
+   "instructorEmail": "reda.mabrouk@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 0,
+   "slot": 2,
+   "room": "Hall 3",
+   "course": "بحوث عمليات",
+   "sessionType": "Sec 1-3",
+   "instructorName": "م/ روان علي",
+   "instructorEmail": "rawan.ali@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 1,
+   "slot": 0,
+   "room": "Lab A",
+   "course": "معماريات الحاسب",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ آلاء صحصاح",
+   "instructorEmail": "alaa.sahsah@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 1,
+   "slot": 0,
+   "room": "Lab C",
+   "course": "تخطيط موارد الشركات",
+   "sessionType": "Sec 2",
+   "instructorName": "م/ سما تركي",
+   "instructorEmail": "sama.torky@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 1,
+   "slot": 0,
+   "room": "Lab 3",
+   "course": "تخطيط موارد الشركات",
+   "sessionType": "Sec 3",
+   "instructorName": "م/ إبراهيم محمد",
+   "instructorEmail": "ibrahim.mohamed@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 1,
+   "slot": 1,
+   "room": "Lab 8",
+   "course": "شبكات الحاسب",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ آلاء صحصاح",
+   "instructorEmail": "alaa.sahsah@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 1,
+   "slot": 1,
+   "room": "Lab 7",
+   "course": "شبكات الحاسب",
+   "sessionType": "Sec 2",
+   "instructorName": "م/ أنسام حمدي",
+   "instructorEmail": "ansam.hamdy@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 1,
+   "slot": 1,
+   "room": "Lab 2",
+   "course": "معماريات الحاسب",
+   "sessionType": "Sec 3",
+   "instructorName": "م/ آلاء صحصاح",
+   "instructorEmail": "alaa.sahsah@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 1,
+   "slot": 2,
+   "room": "Lab 1",
+   "course": "هندسة البرمجيات",
+   "sessionType": "Sec 1",
+   "instructorName": "م/ عبدالله رشوان",
+   "instructorEmail": "abdullah.rashwan@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 1,
+   "slot": 2,
+   "room": "Lab 1",
+   "course": "شبكات الحاسب",
+   "sessionType": "Sec 2",
+   "instructorName": "م/ محمد سامي",
+   "instructorEmail": "mohamed.samy@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 1,
+   "slot": 3,
+   "room": "Hall 2",
+   "course": "تخطيط موارد الشركات",
+   "sessionType": "Lecture",
+   "instructorName": "د/ معتصم درار",
+   "instructorEmail": "moatasem.darar@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 2,
+   "slot": 0,
+   "room": "Auditorium 2",
+   "course": "تحليل عددي",
+   "sessionType": "Sec 1-3",
+   "instructorName": "د/ عادل عطا",
+   "instructorEmail": "adel.ata@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 2,
+   "slot": 1,
+   "room": "Auditorium 2",
+   "course": "تحليل عددي",
+   "sessionType": "Lecture",
+   "instructorName": "د/ عادل عطا",
+   "instructorEmail": "adel.ata@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 2,
+   "slot": 2,
+   "room": "Lab 4",
+   "course": "شبكات الحاسب",
+   "sessionType": "Sec 3",
+   "instructorName": "م/ محمد سامي",
+   "instructorEmail": "mohamed.samy@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 2,
+   "slot": 3,
+   "room": "Lab 5",
+   "course": "معماريات الحاسب",
+   "sessionType": "Sec 2",
+   "instructorName": "م/ آلاء صحصاح",
+   "instructorEmail": "alaa.sahsah@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 2,
+   "slot": 3,
+   "room": "Lab 1",
+   "course": "هندسة البرمجيات",
+   "sessionType": "Sec 3",
+   "instructorName": "م/ عبدالله رشوان",
+   "instructorEmail": "abdullah.rashwan@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 3,
+   "slot": 0,
+   "room": "Auditorium 3",
+   "course": "شبكات الحاسب",
+   "sessionType": "Lecture",
+   "instructorName": "د/ انراب",
+   "instructorEmail": "enrab@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 3,
+   "slot": 1,
+   "room": "Auditorium 2",
+   "course": "معماريات الحاسب",
+   "sessionType": "Lecture",
+   "instructorName": "د/ مصطفى البار",
+   "instructorEmail": "mostafa.elbar@labmap.edu"
+  },
+  {
+   "track": "IS",
+   "day": 3,
+   "slot": 3,
+   "room": "Auditorium 3",
+   "course": "بحوث عمليات",
+   "sessionType": "Lecture",
+   "instructorName": "د/ مصطفى البار",
+   "instructorEmail": "mostafa.elbar@labmap.edu"
+  },
+  {
+   "track": "Y1",
+   "day": 0,
+   "slot": 0,
+   "room": "Auditorium 1",
+   "course": "Programming Fundamentals",
+   "sessionType": "Lecture",
+   "instructorName": "Eng. Sarah Johnson",
+   "instructorEmail": "sarah.j@fci.kfs.edu.eg"
+  },
+  {
+   "track": "Y1",
+   "day": 0,
+   "slot": 2,
+   "room": "Lab A",
+   "course": "Programming Fundamentals",
+   "sessionType": "Sec 1",
+   "instructorName": "Eng. Sarah Johnson",
+   "instructorEmail": "sarah.j@fci.kfs.edu.eg"
+  },
+  {
+   "track": "Y1",
+   "day": 1,
+   "slot": 1,
+   "room": "Hall 1",
+   "course": "Digital Logic Design",
+   "sessionType": "Lecture",
+   "instructorName": "Eng. Ahmed Ali",
+   "instructorEmail": "ahmed.ali@fci.kfs.edu.eg"
+  },
+  {
+   "track": "Y1",
+   "day": 2,
+   "slot": 0,
+   "room": "Lab 2",
+   "course": "Digital Logic Design",
+   "sessionType": "Sec 1",
+   "instructorName": "Eng. Ahmed Ali",
+   "instructorEmail": "ahmed.ali@fci.kfs.edu.eg"
+  },
+  {
+   "track": "Y1",
+   "day": 3,
+   "slot": 1,
+   "room": "Lab 1",
+   "course": "Programming Fundamentals",
+   "sessionType": "Sec 3",
+   "instructorName": "Eng. Hassan Mahmoud",
+   "instructorEmail": "hassan.m@fci.kfs.edu.eg"
+  },
+  {
+   "track": "Y2",
+   "day": 0,
+   "slot": 3,
+   "room": "Lab D",
+   "course": "Computer Architecture",
+   "sessionType": "Sec 3 CS",
+   "instructorName": "Eng. Omar Farouk",
+   "instructorEmail": "omar.f@fci.kfs.edu.eg"
+  },
+  {
+   "track": "Y2",
+   "day": 2,
+   "slot": 2,
+   "room": "Auditorium 2",
+   "course": "Data Structures & Algorithms",
+   "sessionType": "Lecture",
+   "instructorName": "Eng. Layla Ibrahim",
+   "instructorEmail": "layla.i@fci.kfs.edu.eg"
+  },
+  {
+   "track": "Y2",
+   "day": 3,
+   "slot": 1,
+   "room": "Lab B",
+   "course": "Data Structures & Algorithms",
+   "sessionType": "Sec 1",
+   "instructorName": "Eng. Layla Ibrahim",
+   "instructorEmail": "layla.i@fci.kfs.edu.eg"
+  },
+  {
+   "track": "Y4",
+   "day": 0,
+   "slot": 1,
+   "room": "Auditorium 3",
+   "course": "Artificial Intelligence",
+   "sessionType": "Lecture",
+   "instructorName": "Eng. Youssef Nabil",
+   "instructorEmail": "youssef.n@fci.kfs.edu.eg"
+  },
+  {
+   "track": "Y4",
+   "day": 1,
+   "slot": 0,
+   "room": "Lab B",
+   "course": "Artificial Intelligence",
+   "sessionType": "Sec 1",
+   "instructorName": "Eng. Youssef Nabil",
+   "instructorEmail": "youssef.n@fci.kfs.edu.eg"
+  },
+  {
+   "track": "Y4",
+   "day": 2,
+   "slot": 2,
+   "room": "Auditorium 1",
+   "course": "Cybersecurity & Cryptography",
+   "sessionType": "Lecture",
+   "instructorName": "Eng. Rania Hamdy",
+   "instructorEmail": "rania.h@fci.kfs.edu.eg"
+  },
+  {
+   "track": "Y4",
+   "day": 3,
+   "slot": 2,
+   "room": "Lab 5",
+   "course": "Cybersecurity & Cryptography",
+   "sessionType": "Sec 1",
+   "instructorName": "Eng. Rania Hamdy",
+   "instructorEmail": "rania.h@fci.kfs.edu.eg"
+  }
+ ],
+ "subjects": [
+  {
+   "id": "pf101",
+   "code": "CS101",
+   "name": "أساسيات البرمجة (Programming Fundamentals)",
+   "yearLevel": 1,
+   "badge": "PF",
+   "lectureHall": "Auditorium 1",
+   "description": "Introduction to structured programming, control flow, arrays, functions, and modular problem solving.",
+   "instructors": [
+    {
+     "name": "م/ صفاء",
+     "email": "safa@labmap.edu",
+     "sections": "Sec 1 & Sec 2",
+     "assignedLab": "Lab 2",
+     "officeHours": "Sun 9:00 AM - 11:00 AM"
+    },
+    {
+     "name": "م/ محمد سامي",
+     "email": "mohamed.samy@labmap.edu",
+     "sections": "Sec 3 & Sec 4",
+     "assignedLab": "Lab 3",
+     "officeHours": "Wed 3:00 PM - 5:00 PM"
+    }
+   ]
+  },
+  {
+   "id": "dl102",
+   "code": "CS102",
+   "name": "تصميم المنطق الرقمي (Digital Logic Design)",
+   "yearLevel": 1,
+   "badge": "DL",
+   "lectureHall": "Hall 1",
+   "description": "Boolean algebra, Karnaugh maps, combinational circuits, flip-flops, and sequential logic.",
+   "instructors": [
+    {
+     "name": "م/ هبه الرحمن",
+     "email": "heba.elrahman@labmap.edu",
+     "sections": "Sec 1 & Sec 2",
+     "assignedLab": "Lab 8",
+     "officeHours": "Mon 11:00 AM - 1:00 PM"
+    },
+    {
+     "name": "م/ آلاء صحصاح",
+     "email": "alaa.sahsah@labmap.edu",
+     "sections": "Sec 3 & Sec 4",
+     "assignedLab": "Lab A",
+     "officeHours": "Mon 9:00 AM - 11:00 AM"
+    }
+   ]
+  },
+  {
+   "id": "dsa201",
+   "code": "CS201",
+   "name": "هياكل البيانات (Data Structures)",
+   "yearLevel": 2,
+   "badge": "DS",
+   "lectureHall": "Auditorium 2",
+   "description": "Linear lists, stacks, queues, trees, heaps, hash tables, and graph traversal.",
+   "instructors": [
+    {
+     "name": "م/ عبدالله رشوان",
+     "email": "abdullah.rashwan@labmap.edu",
+     "sections": "Sec 1 & Sec 2",
+     "assignedLab": "Lab 1",
+     "officeHours": "Mon 11:00 AM - 1:00 PM"
+    },
+    {
+     "name": "م/ أسماء",
+     "email": "asmaa@labmap.edu",
+     "sections": "Sec 3 & Sec 4",
+     "assignedLab": "Lab 2",
+     "officeHours": "Tue 9:00 AM - 11:00 AM"
+    }
+   ]
+  },
+  {
+   "id": "db202",
+   "code": "CS202",
+   "name": "قواعد البيانات (Database Systems)",
+   "yearLevel": 2,
+   "badge": "DB",
+   "lectureHall": "Hall 2",
+   "description": "Entity-relationship modeling, relational algebra, SQL queries, normalization, and transactions.",
+   "instructors": [
+    {
+     "name": "م/ ندى ناصف",
+     "email": "nada.nassef@labmap.edu",
+     "sections": "Sec 1",
+     "assignedLab": "Lab A",
+     "officeHours": "Thu 11:00 AM - 1:00 PM"
+    },
+    {
+     "name": "م/ إبراهيم محمد",
+     "email": "ibrahim.mohamed@labmap.edu",
+     "sections": "Sec 2",
+     "assignedLab": "Lab 3",
+     "officeHours": "Mon 9:00 AM - 11:00 AM"
+    }
+   ]
+  },
+  {
+   "id": "se301",
+   "code": "CS301",
+   "name": "هندسة البرمجيات (Software Engineering)",
+   "yearLevel": 3,
+   "badge": "SE",
+   "lectureHall": "Auditorium 2",
+   "description": "Software process models, requirements analysis, UML modeling, design patterns, and testing.",
+   "instructors": [
+    {
+     "name": "أ.م.د/ رضا مبروك / د/ محمد عطية",
+     "email": "reda.mabrouk@labmap.edu",
+     "sections": "Lecture (CS / IT / IS)",
+     "assignedLab": "Auditorium 2",
+     "officeHours": "Sun 11:00 AM - 1:00 PM"
+    },
+    {
+     "name": "م/ منار الحسيني",
+     "email": "manar.elhosseiny@labmap.edu",
+     "sections": "Sec 1-4 (CS / IT / IS)",
+     "assignedLab": "Lab 4 / Lab B / Lab A / Lab C",
+     "officeHours": "Sun, Tue & Wed"
+    },
+    {
+     "name": "م/ عبدالله رشوان",
+     "email": "abdullah.rashwan@labmap.edu",
+     "sections": "Sec 2-3 CS & Sec 3 IT",
+     "assignedLab": "Lab 1",
+     "officeHours": "Mon 11:00 AM - 1:00 PM & Tue 9:00 AM - 11:00 AM"
+    }
+   ]
+  },
+  {
+   "id": "ca302",
+   "code": "CS302",
+   "name": "معماريات الحاسب (Computer Architecture)",
+   "yearLevel": 3,
+   "badge": "CA",
+   "lectureHall": "Auditorium 2",
+   "description": "Instruction set architecture, data path and control unit design, pipelining, and cache hierarchy.",
+   "instructors": [
+    {
+     "name": "د/ مصطفى البار",
+     "email": "mostafa.elbar@labmap.edu",
+     "sections": "Lecture (CS / IT / IS)",
+     "assignedLab": "Auditorium 2",
+     "officeHours": "Wed 11:00 AM - 1:00 PM"
+    },
+    {
+     "name": "م/ هبه الرحمن",
+     "email": "heba.elrahman@labmap.edu",
+     "sections": "Sec 1 CS & Sec 3-4 CS",
+     "assignedLab": "Lab B / Lab C / Lab 8",
+     "officeHours": "Sun & Tue"
+    },
+    {
+     "name": "م/ مرام",
+     "email": "maram@labmap.edu",
+     "sections": "Sec 1-3 IT & Sec 2 CS",
+     "assignedLab": "Lab 4 / Lab 3 / Lab D",
+     "officeHours": "Sun & Tue"
+    },
+    {
+     "name": "م/ آلاء صحصاح",
+     "email": "alaa.sahsah@labmap.edu",
+     "sections": "Sec 1 & Sec 3 IS",
+     "assignedLab": "Lab A / Lab 2",
+     "officeHours": "Mon 9:00 AM - 1:00 PM"
+    }
+   ]
+  },
+  {
+   "id": "net303",
+   "code": "IT303",
+   "name": "شبكات الحاسب (Computer Networks)",
+   "yearLevel": 3,
+   "badge": "NET",
+   "lectureHall": "Auditorium 3",
+   "description": "Layered network architectures, TCP/IP suite, switching, routing protocols, and network administration.",
+   "instructors": [
+    {
+     "name": "د/ انراب",
+     "email": "enrab@labmap.edu",
+     "sections": "Lecture (CS / IT / IS / Bio)",
+     "assignedLab": "Auditorium 3 / Hall 1",
+     "officeHours": "Wed 9:00 AM - 11:00 AM & 11:00 AM - 1:00 PM"
+    },
+    {
+     "name": "م/ أنسام حمدي",
+     "email": "ansam.hamdy@labmap.edu",
+     "sections": "Sec 1 & Sec 3 CS / IT / IS",
+     "assignedLab": "Lab D / Lab C / Lab 6",
+     "officeHours": "Sun, Mon, Tue & Wed"
+    },
+    {
+     "name": "م/ محمد سامي",
+     "email": "mohamed.samy@labmap.edu",
+     "sections": "Sec 2 CS, Sec 3 IS & Sec 1 Bio",
+     "assignedLab": "Lab 3 / Lab 4",
+     "officeHours": "Mon, Tue & Wed"
+    }
+   ]
+  },
+  {
+   "id": "or304",
+   "code": "OR304",
+   "name": "بحوث عمليات (Operations Research)",
+   "yearLevel": 3,
+   "badge": "OR",
+   "lectureHall": "Auditorium 3",
+   "description": "Linear programming, simplex optimization, duality, network flow, and decision models.",
+   "instructors": [
+    {
+     "name": "د/ مصطفى البار",
+     "email": "mostafa.elbar@labmap.edu",
+     "sections": "Lecture (CS / IT / IS)",
+     "assignedLab": "Auditorium 3",
+     "officeHours": "Wed 3:00 PM - 5:00 PM"
+    },
+    {
+     "name": "م/ روان علي",
+     "email": "rawan.ali@labmap.edu",
+     "sections": "Sec 1-4 CS & Sec 1-3 IS",
+     "assignedLab": "Hall 3",
+     "officeHours": "Sun 1:00 PM - 5:00 PM"
+    },
+    {
+     "name": "م/ مرام",
+     "email": "maram@labmap.edu",
+     "sections": "Sec 1-3 IT",
+     "assignedLab": "Hall 1",
+     "officeHours": "Mon 11:00 AM - 1:00 PM"
+    }
+   ]
+  },
+  {
+   "id": "num305",
+   "code": "MA305",
+   "name": "تحليل عددي (Numerical Analysis)",
+   "yearLevel": 3,
+   "badge": "NUM",
+   "lectureHall": "Auditorium 2",
+   "description": "Root-finding methods, linear systems, interpolation, numerical integration, and differential equations.",
+   "instructors": [
+    {
+     "name": "د/ عادل عطا",
+     "email": "adel.ata@labmap.edu",
+     "sections": "Lecture & Sections (CS / IS / Bio)",
+     "assignedLab": "Auditorium 2",
+     "officeHours": "Sun, Tue & Wed"
+    },
+    {
+     "name": "أ.د/ أسامة أبوسعدة",
+     "email": "osama.abusada@labmap.edu",
+     "sections": "Lecture (Bio)",
+     "assignedLab": "Hall 2",
+     "officeHours": "Wed 9:00 AM - 11:00 AM"
+    }
+   ]
+  },
+  {
+   "id": "mm306",
+   "code": "IT306",
+   "name": "مقدمة في تكنولوجيا الوسائط المتعددة (Multimedia Technology)",
+   "yearLevel": 3,
+   "badge": "MM",
+   "lectureHall": "Auditorium 3",
+   "description": "Digital audio, image representation, video compression, and multimedia system processing.",
+   "instructors": [
+    {
+     "name": "أ.م.د/ مي رمضان",
+     "email": "mai.ramadan@labmap.edu",
+     "sections": "Lecture (IT)",
+     "assignedLab": "Auditorium 3",
+     "officeHours": "Sun 1:00 PM - 3:00 PM"
+    },
+    {
+     "name": "م/ أسماء",
+     "email": "asmaa@labmap.edu",
+     "sections": "Sec 1 & Sec 2 IT",
+     "assignedLab": "Lab 6",
+     "officeHours": "Sun 9:00 AM - 11:00 AM & Wed 1:00 PM - 3:00 PM"
+    },
+    {
+     "name": "م/ محمد سامي",
+     "email": "mohamed.samy@labmap.edu",
+     "sections": "Sec 3 IT",
+     "assignedLab": "Lab 3",
+     "officeHours": "Tue 9:00 AM - 11:00 AM"
+    }
+   ]
+  },
+  {
+   "id": "mob307",
+   "code": "IT307",
+   "name": "الهواتف الذكية (Mobile Programming)",
+   "yearLevel": 3,
+   "badge": "MOB",
+   "lectureHall": "Hall 1",
+   "description": "Mobile application lifecycle, UI layouts, state management, local storage, and device APIs.",
+   "instructors": [
+    {
+     "name": "د/ انراب",
+     "email": "enrab@labmap.edu",
+     "sections": "Lecture (IT)",
+     "assignedLab": "Hall 1",
+     "officeHours": "Mon 9:00 AM - 11:00 AM"
+    },
+    {
+     "name": "م/ فاطمة شوقي",
+     "email": "fatma.shawky@labmap.edu",
+     "sections": "Sec 1, 2 & 3 IT",
+     "assignedLab": "Lab 7 / Lab B / Lab 1",
+     "officeHours": "Sun, Mon & Tue"
+    }
+   ]
+  },
+  {
+   "id": "erp308",
+   "code": "IS308",
+   "name": "تخطيط موارد الشركات (Enterprise Resource Planning)",
+   "yearLevel": 3,
+   "badge": "ERP",
+   "lectureHall": "Hall 2",
+   "description": "Integrated business processes, supply chain modules, financial workflows, and enterprise systems.",
+   "instructors": [
+    {
+     "name": "د/ معتصم درار",
+     "email": "moatasem.darar@labmap.edu",
+     "sections": "Lecture (IS)",
+     "assignedLab": "Hall 2",
+     "officeHours": "Mon 3:00 PM - 5:00 PM"
+    },
+    {
+     "name": "م/ سما تركي",
+     "email": "sama.torky@labmap.edu",
+     "sections": "Sec 1 & Sec 2 IS",
+     "assignedLab": "Lab A / Lab C",
+     "officeHours": "Sun & Mon"
+    },
+    {
+     "name": "م/ إبراهيم محمد",
+     "email": "ibrahim.mohamed@labmap.edu",
+     "sections": "Sec 3 IS",
+     "assignedLab": "Lab 3",
+     "officeHours": "Mon 9:00 AM - 11:00 AM"
+    }
+   ]
+  },
+  {
+   "id": "cg309",
+   "code": "CS309",
+   "name": "الرسم بالحاسب (Computer Graphics)",
+   "yearLevel": 3,
+   "badge": "CG",
+   "lectureHall": "Auditorium 1",
+   "description": "2D/3D transformations, rasterization, shading models, lighting, and rendering pipelines.",
+   "instructors": [
+    {
+     "name": "أ.م.د/ علاء اللقاني",
+     "email": "alaa.ellagany@labmap.edu",
+     "sections": "Lecture (CS)",
+     "assignedLab": "Auditorium 1",
+     "officeHours": "Mon 1:00 PM - 3:00 PM"
+    },
+    {
+     "name": "م/ هبه الرحمن",
+     "email": "heba.elrahman@labmap.edu",
+     "sections": "Sec 1 & Sec 3 CS",
+     "assignedLab": "Lab 7",
+     "officeHours": "Sun 9:00 AM - 11:00 AM & Wed 1:00 PM - 3:00 PM"
+    },
+    {
+     "name": "م/ صفاء",
+     "email": "safa@labmap.edu",
+     "sections": "Sec 2 & Sec 4 CS",
+     "assignedLab": "Lab 2 / Lab B",
+     "officeHours": "Tue 3:00 PM - 5:00 PM & Wed 1:00 PM - 3:00 PM"
+    }
+   ]
+  },
+  {
+   "id": "ai401",
+   "code": "CS401",
+   "name": "الذكاء الاصطناعي (Artificial Intelligence)",
+   "yearLevel": 4,
+   "badge": "AI",
+   "lectureHall": "Auditorium 3",
+   "description": "Informed and adversarial search, knowledge representation, probabilistic reasoning, and machine learning.",
+   "instructors": [
+    {
+     "name": "أ.م.د/ رضا مبروك",
+     "email": "reda.mabrouk@labmap.edu",
+     "sections": "Lecture & Sections",
+     "assignedLab": "Lab B",
+     "officeHours": "Tue 11:00 AM - 1:00 PM"
+    }
+   ]
+  },
+  {
+   "id": "sec402",
+   "code": "IT402",
+   "name": "أمن المعلومات والتشفير (Cybersecurity & Cryptography)",
+   "yearLevel": 4,
+   "badge": "SEC",
+   "lectureHall": "Auditorium 1",
+   "description": "Symmetric/asymmetric ciphers, hashing, authentication protocols, and network defense.",
+   "instructors": [
+    {
+     "name": "د/ معتصم درار",
+     "email": "moatasem.darar@labmap.edu",
+     "sections": "Lecture & Sections",
+     "assignedLab": "Lab 5",
+     "officeHours": "Thu 11:00 AM - 1:00 PM"
+    }
+   ]
+  }
+ ],
+ "users": [
+  {
+   "email": "amr@fci.kfs.edu.eg",
+   "password": "password123",
+   "fullName": "Amr",
+   "role": "student",
+   "yearLevel": 3,
+   "department": "IT",
+   "section": "Sec3",
+   "studentId": "202401303"
+  },
+  {
+   "email": "mostafa@fci.kfs.edu.eg",
+   "password": "password123",
+   "fullName": "Mostafa",
+   "role": "student",
+   "yearLevel": 3,
+   "department": "CS",
+   "section": "Sec4",
+   "studentId": "202401304"
+  },
+  {
+   "email": "it.sec3@fci.kfs.edu.eg",
+   "password": "password123",
+   "fullName": "Student (IT Sec3)",
+   "role": "student",
+   "yearLevel": 3,
+   "department": "IT",
+   "section": "Sec3",
+   "studentId": "202401303"
+  },
+  {
+   "email": "cs.sec4@fci.kfs.edu.eg",
+   "password": "password123",
+   "fullName": "Student (CS Sec4)",
+   "role": "student",
+   "yearLevel": 4,
+   "department": "CS",
+   "section": "Sec4",
+   "studentId": "202401404"
+  },
+  {
+   "email": "student.y2@fci.kfs.edu.eg",
+   "password": "password123",
+   "fullName": "Student (CS Sec2)",
+   "role": "student",
+   "yearLevel": 2,
+   "department": "CS",
+   "section": "Sec2",
+   "studentId": "202401202"
+  },
+  {
+   "email": "sarah.j@fci.kfs.edu.eg",
+   "password": "password123",
+   "fullName": "Eng. Sarah Johnson",
+   "role": "instructor",
+   "yearLevel": 0,
+   "department": "CS",
+   "section": "",
+   "studentId": ""
+  },
+  {
+   "email": "admin@fci.kfs.edu.eg",
+   "password": "password123",
+   "fullName": "Dept. Head Admin",
+   "role": "admin",
+   "yearLevel": 0,
+   "department": "CS",
+   "section": "",
+   "studentId": ""
+  }
+ ]
+}

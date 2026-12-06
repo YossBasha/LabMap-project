@@ -1,0 +1,41 @@
+{
+  "rules": {
+    "users": {
+      ".read": "auth != null && root.child('users').child(auth.token.email.toLowerCase().replace('.', ',')).child('role').val() === 'admin'",
+      "$k": {
+        ".read": "auth != null && (auth.token.email.toLowerCase().replace('.', ',') === $k || root.child('users').child(auth.token.email.toLowerCase().replace('.', ',')).child('role').val() === 'admin')",
+        ".write": "auth != null && root.child('users').child(auth.token.email.toLowerCase().replace('.', ',')).child('role').val() === 'admin'"
+      }
+    },
+    "instructors": {
+      ".read": "auth != null",
+      ".write": "auth != null && root.child('users').child(auth.token.email.toLowerCase().replace('.', ',')).child('role').val() === 'admin'"
+    },
+    "rooms": {
+      ".read": "auth != null",
+      ".write": "auth != null && root.child('users').child(auth.token.email.toLowerCase().replace('.', ',')).child('role').val() === 'admin'"
+    },
+    "subjects": {
+      ".read": "auth != null",
+      ".write": "auth != null && root.child('users').child(auth.token.email.toLowerCase().replace('.', ',')).child('role').val() === 'admin'"
+    },
+    "timetable": {
+      ".read": "auth != null",
+      ".write": "auth != null && (root.child('users').child(auth.token.email.toLowerCase().replace('.', ',')).child('role').val() === 'admin' || root.child('users').child(auth.token.email.toLowerCase().replace('.', ',')).child('role').val() === 'instructor')"
+    },
+    "requests": {
+      ".read": "auth != null",
+      "$id": {
+        ".write": "auth != null && (root.child('users').child(auth.token.email.toLowerCase().replace('.', ',')).child('role').val() === 'admin' || (root.child('users').child(auth.token.email.toLowerCase().replace('.', ',')).child('role').val() === 'instructor' && (newData.exists() ? newData.child('instructorEmail').val() : data.child('instructorEmail').val()).toLowerCase() === auth.token.email.toLowerCase()))"
+      }
+    },
+    "student_updates": {
+      ".read": "auth != null",
+      ".write": "auth != null && (root.child('users').child(auth.token.email.toLowerCase().replace('.', ',')).child('role').val() === 'admin' || root.child('users').child(auth.token.email.toLowerCase().replace('.', ',')).child('role').val() === 'instructor')"
+    },
+    "meta": {
+      ".read": "auth != null",
+      ".write": "auth != null && root.child('users').child(auth.token.email.toLowerCase().replace('.', ',')).child('role').val() === 'admin'"
+    }
+  }
+}

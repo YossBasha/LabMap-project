@@ -1,0 +1,9 @@
+{
+  "users": {
+    "admin@labmap,edu": {
+      "email": "admin@labmap.edu",
+      "fullName": "Dept. Head Admin",
+      "role": "admin"
+    }
+  }
+}
