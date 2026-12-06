@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_screen"
+    tools:ignore="HardcodedText">
+
+    <ScrollView
+        android:id="@+id/scheduleScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:overScrollMode="ifContentScrolls"
+        android:scrollbars="vertical">
+
+        <LinearLayout
+            android:id="@+id/scheduleMainContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="80dp">
+
+            <include layout="@layout/view_app_header" />
+
+            <!-- Reschedule Alert Card -->
+            <FrameLayout
+                android:id="@+id/rescheduleAlertCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginEnd="24dp"
+                android:background="@drawable/bg_note"
+                android:padding="16dp"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/LabMapText"
+                            android:layout_width="wrap_content"
+                            android:layout_height="22dp"
+                            android:background="@drawable/bg_badge_orange"
+                            android:gravity="center"
+                            android:paddingHorizontal="10dp"
+                            android:text="SCHEDULE UPDATE"
+                            android:textColor="@color/labmap_orange"
+                            android:textSize="10sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/rescheduleAlertTime"
+                            style="@style/LabMapBody"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="end"
+                            android:text="15 mins ago"
+                            android:textSize="11sp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/rescheduleAlertText"
+                        style="@style/LabMapText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:text="Notice: Computer Networks Lab relocated from Lab 3 to Lab B for Wednesday 1:00 PM slot."
+                        android:textColor="@color/labmap_violet"
+                        android:textSize="13sp" />
+                </LinearLayout>
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/scheduleTitleText"
+                style="@style/LabMapTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="28dp"
+                android:layout_marginEnd="24dp"
+                android:text="My schedule" />
+
+            <TextView
+                android:id="@+id/scheduleSubtitleText"
+                style="@style/LabMapBody"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="24dp"
+                android:text="Your teaching week at a glance." />
+
+            <TextView
+                android:id="@+id/scheduleSectionText"
+                style="@style/LabMapSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginEnd="24dp"
+                android:letterSpacing="0"
+                android:text="WEEKLY VIEW · YEAR 2 SCHEDULE"
+                android:textSize="10sp" />
+
+            <!-- Horizontally Scrollable Timetable Grid Container -->
+            <HorizontalScrollView
+                android:id="@+id/timetableHorizontalScroll"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginEnd="24dp"
+                android:background="@drawable/bg_card"
+                android:fillViewport="false"
+                android:overScrollMode="ifContentScrolls"
+                android:padding="8dp"
+                android:scrollbars="horizontal">
+
+                <GridLayout
+                    android:id="@+id/timetableGrid"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:columnCount="5"
+                    android:rowCount="6">
+
+                    <TextView style="@style/TimetableDayHeader" android:text="DAY" />
+                    <TextView style="@style/TimetableHeader" android:text="9 AM – 11 AM" />
+                    <TextView style="@style/TimetableHeader" android:text="11 AM – 1 PM" />
+                    <TextView style="@style/TimetableHeader" android:text="1 PM – 3 PM" />
+                    <TextView style="@style/TimetableHeader" android:text="3 PM – 5 PM" />
+
+                    <!-- Row 1: Sunday -->
+                    <TextView style="@style/TimetableDay" android:text="Sunday" />
+                    <TextView android:id="@+id/cell_sun_1" style="@style/TimetableCell" android:text="—" />
+                    <TextView android:id="@+id/cell_sun_2" style="@style/TimetableCell" android:text="—" />
+                    <TextView android:id="@+id/cell_sun_3" style="@style/TimetableCell" android:text="—" />
+                    <TextView android:id="@+id/cell_sun_4" style="@style/TimetableCell" android:text="—" />
+
+                    <!-- Row 2: Monday -->
+                    <TextView style="@style/TimetableDay" android:text="Monday" />
+                    <TextView android:id="@+id/cell_mon_1" style="@style/TimetableCell" android:text="—" />
+                    <TextView android:id="@+id/cell_mon_2" style="@style/TimetableCell" android:text="—" />
+                    <TextView android:id="@+id/cell_mon_3" style="@style/TimetableCell" android:text="—" />
+                    <TextView android:id="@+id/cell_mon_4" style="@style/TimetableCell" android:text="—" />
+
+                    <!-- Row 3: Tuesday -->
+                    <TextView style="@style/TimetableDay" android:text="Tuesday" />
+                    <TextView android:id="@+id/cell_tue_1" style="@style/TimetableCell" android:text="—" />
+                    <TextView android:id="@+id/cell_tue_2" style="@style/TimetableCell" android:text="—" />
+                    <TextView android:id="@+id/cell_tue_3" style="@style/TimetableCell" android:text="—" />
+                    <TextView android:id="@+id/cell_tue_4" style="@style/TimetableCell" android:text="—" />
+
+                    <!-- Row 4: Wednesday -->
+                    <TextView style="@style/TimetableDay" android:text="Wednesday" />
+                    <TextView android:id="@+id/cell_wed_1" style="@style/TimetableCell" android:text="—" />
+                    <TextView android:id="@+id/cell_wed_2" style="@style/TimetableCell" android:text="—" />
+                    <TextView android:id="@+id/cell_wed_3" style="@style/TimetableCell" android:text="—" />
+                    <TextView android:id="@+id/cell_wed_4" style="@style/TimetableCell" android:text="—" />
+
+                    <!-- Row 5: Thursday -->
+                    <TextView style="@style/TimetableDay" android:text="Thursday" />
+                    <TextView android:id="@+id/cell_thu_1" style="@style/TimetableCell" android:text="—" />
+                    <TextView android:id="@+id/cell_thu_2" style="@style/TimetableCell" android:text="—" />
+                    <TextView android:id="@+id/cell_thu_3" style="@style/TimetableCell" android:text="—" />
+                    <TextView android:id="@+id/cell_thu_4" style="@style/TimetableCell" android:text="—" />
+                </GridLayout>
+            </HorizontalScrollView>
+
+            <!-- Enrolled Courses List Header -->
+            <TextView
+                android:id="@+id/coursesSectionText"
+                style="@style/LabMapSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="24dp"
+                android:letterSpacing="0"
+                android:text="YOUR ENROLLED COURSES" />
+
+            <LinearLayout
+                android:id="@+id/coursesContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginEnd="24dp"
+                android:orientation="vertical" />
+
+            <!-- Action Buttons -->
+            <Button
+                android:id="@+id/subjectInstructorsButton"
+                style="@style/LabMapButton"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="24dp"
+                android:text="SUBJECT INSTRUCTORS" />
+
+            <Button
+                android:id="@+id/campusDirectoryButton"
+                style="@style/LabMapSecondaryButton"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginEnd="24dp"
+                android:text="CAMPUS DIRECTORY" />
+
+            <Button
+                android:id="@+id/currentRequestsButton"
+                style="@style/LabMapSecondaryButton"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginEnd="24dp"
+                android:text="CURRENT REQUESTS"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/adminDashboardButton"
+                style="@style/LabMapButton"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginEnd="24dp"
+                android:text="ADMIN DASHBOARD"
+                android:visibility="gone" />
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/view_bottom_nav" />
+</FrameLayout>

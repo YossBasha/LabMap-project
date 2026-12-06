@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_screen"
+    tools:ignore="HardcodedText">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="96dp">
+
+            <include layout="@layout/view_app_header" />
+
+            <TextView
+                android:id="@+id/backButton"
+                style="@style/LabMapTitle"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="36dp"
+                android:layout_marginEnd="24dp"
+                android:gravity="center_vertical"
+                android:text="← Campus Directory" />
+
+            <TextView
+                style="@style/LabMapBody"
+                android:layout_width="match_parent"
+                android:layout_height="20dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="24dp"
+                android:text="Select a floor to check room status" />
+
+            <!-- Search & Filter Bar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="24dp"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/searchEditText"
+                    style="@style/LabMapBody"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:autofillHints=""
+                    android:background="@drawable/bg_field"
+                    android:hint="Search rooms or subjects..."
+                    android:imeOptions="actionSearch"
+                    android:inputType="text"
+                    android:paddingHorizontal="14dp"
+                    android:textColorHint="#B8C4CB"
+                    android:textSize="13sp" />
+
+                <Space
+                    android:layout_width="8dp"
+                    android:layout_height="1dp" />
+
+                <TextView
+                    android:id="@+id/chipFilterAvailable"
+                    style="@style/LabMapChip"
+                    android:layout_width="100dp"
+                    android:layout_height="44dp"
+                    android:text="Available Only"
+                    android:textSize="11sp" />
+            </LinearLayout>
+
+            <!-- Floor Selector Chips -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="24dp"
+                android:orientation="horizontal">
+                <TextView
+                    android:id="@+id/chipGround"
+                    style="@style/LabMapChip"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:text="Ground" />
+                <Space android:layout_width="6dp" android:layout_height="1dp" />
+                <TextView
+                    android:id="@+id/chipFloor1"
+                    style="@style/LabMapChipSelected"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:text="Floor 1" />
+                <Space android:layout_width="6dp" android:layout_height="1dp" />
+                <TextView
+                    android:id="@+id/chipFloor2"
+                    style="@style/LabMapChip"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:text="Floor 2" />
+                <Space android:layout_width="6dp" android:layout_height="1dp" />
+                <TextView
+                    android:id="@+id/chipFloor3"
+                    style="@style/LabMapChip"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:text="Floor 3" />
+                <Space android:layout_width="6dp" android:layout_height="1dp" />
+                <TextView
+                    android:id="@+id/chipFloor4"
+                    style="@style/LabMapChip"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:text="Floor 4" />
+            </LinearLayout>
+
+            <!-- GROUND FLOOR CARDS -->
+            <LinearLayout
+                android:id="@+id/groundFloorLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="24dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <!-- Hall 1 -->
+                <FrameLayout
+                    android:id="@+id/hall1Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card_available">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Hall 1" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="120 Seats • General Lectures" android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_green" android:gravity="center" android:text="Available" android:textColor="@color/labmap_lime" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="#3B4C37" />
+                </FrameLayout>
+
+                <Space android:layout_width="1dp" android:layout_height="16dp" />
+
+                <!-- Hall 2 -->
+                <FrameLayout
+                    android:id="@+id/hall2Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Hall 2" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="100 Seats • Free at 2:00 PM" android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_orange" android:gravity="center" android:text="In Use" android:textColor="@color/labmap_orange" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="@color/labmap_border" />
+                </FrameLayout>
+
+                <Space android:layout_width="1dp" android:layout_height="16dp" />
+
+                <!-- Hall 3 -->
+                <FrameLayout
+                    android:id="@+id/hall3Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card_available">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Hall 3" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="150 Seats • Large Lectures" android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_green" android:gravity="center" android:text="Available" android:textColor="@color/labmap_lime" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="#3B4C37" />
+                </FrameLayout>
+
+                <Space android:layout_width="1dp" android:layout_height="16dp" />
+
+                <!-- Auditorium 1 -->
+                <FrameLayout
+                    android:id="@+id/auditorium1Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card_available">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Auditorium 1" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="300 Seats • Main Events" android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_green" android:gravity="center" android:text="Available" android:textColor="@color/labmap_lime" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="#3B4C37" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <!-- FLOOR 1 CARDS -->
+            <LinearLayout
+                android:id="@+id/floor1Layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="24dp"
+                android:orientation="vertical"
+                android:visibility="visible">
+
+                <!-- Lab A -->
+                <FrameLayout
+                    android:id="@+id/labACard"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card_available">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Lab A" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="30 Workstations • General CS" android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_green" android:gravity="center" android:text="Available" android:textColor="@color/labmap_lime" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="#3B4C37" />
+                </FrameLayout>
+
+                <Space android:layout_width="1dp" android:layout_height="16dp" />
+
+                <!-- Lab 1 -->
+                <FrameLayout
+                    android:id="@+id/lab1Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Lab 1" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="25 Workstations • Free at 4:00 PM" android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_orange" android:gravity="center" android:text="In Use" android:textColor="@color/labmap_orange" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="@color/labmap_border" />
+                </FrameLayout>
+
+                <Space android:layout_width="1dp" android:layout_height="16dp" />
+
+                <!-- Lab 2 -->
+                <FrameLayout
+                    android:id="@+id/lab2Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card_available">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Lab 2" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="30 Workstations • Linux &amp; Networking" android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_green" android:gravity="center" android:text="Available" android:textColor="@color/labmap_lime" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="#3B4C37" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <!-- FLOOR 2 CARDS -->
+            <LinearLayout
+                android:id="@+id/floor2Layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="24dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <!-- Auditorium 2 -->
+                <FrameLayout
+                    android:id="@+id/auditorium2Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card_available">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Auditorium 2" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="200 Seats • Multimedia" android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_green" android:gravity="center" android:text="Available" android:textColor="@color/labmap_lime" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="#3B4C37" />
+                </FrameLayout>
+
+                <Space android:layout_width="1dp" android:layout_height="16dp" />
+
+                <!-- Lab B -->
+                <FrameLayout
+                    android:id="@+id/labBCard"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card_available">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Lab B" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="30 Workstations • AI &amp; Data Science" android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_green" android:gravity="center" android:text="Available" android:textColor="@color/labmap_lime" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="#3B4C37" />
+                </FrameLayout>
+
+                <Space android:layout_width="1dp" android:layout_height="16dp" />
+
+                <!-- Lab 3 -->
+                <FrameLayout
+                    android:id="@+id/lab3Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Lab 3" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="28 Workstations • Free at 3:00 PM" android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_orange" android:gravity="center" android:text="In Use" android:textColor="@color/labmap_orange" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="@color/labmap_border" />
+                </FrameLayout>
+
+                <Space android:layout_width="1dp" android:layout_height="16dp" />
+
+                <!-- Lab 4 -->
+                <FrameLayout
+                    android:id="@+id/lab4Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card_available">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Lab 4" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="30 Workstations • Software Eng." android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_green" android:gravity="center" android:text="Available" android:textColor="@color/labmap_lime" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="#3B4C37" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <!-- FLOOR 3 CARDS -->
+            <LinearLayout
+                android:id="@+id/floor3Layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="24dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <!-- Auditorium 3 -->
+                <FrameLayout
+                    android:id="@+id/auditorium3Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Auditorium 3" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="250 Seats • Free at 5:00 PM" android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_orange" android:gravity="center" android:text="In Use" android:textColor="@color/labmap_orange" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="@color/labmap_border" />
+                </FrameLayout>
+
+                <Space android:layout_width="1dp" android:layout_height="16dp" />
+
+                <!-- Lab C -->
+                <FrameLayout
+                    android:id="@+id/labCCard"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card_available">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Lab C" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="32 Workstations • High Performance" android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_green" android:gravity="center" android:text="Available" android:textColor="@color/labmap_lime" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="#3B4C37" />
+                </FrameLayout>
+
+                <Space android:layout_width="1dp" android:layout_height="16dp" />
+
+                <!-- Lab 5 -->
+                <FrameLayout
+                    android:id="@+id/lab5Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card_available">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Lab 5" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="30 Workstations • Cybersecurity" android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_green" android:gravity="center" android:text="Available" android:textColor="@color/labmap_lime" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="#3B4C37" />
+                </FrameLayout>
+
+                <Space android:layout_width="1dp" android:layout_height="16dp" />
+
+                <!-- Lab 6 -->
+                <FrameLayout
+                    android:id="@+id/lab6Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Lab 6" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="25 Workstations • Free at 1:00 PM" android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_orange" android:gravity="center" android:text="In Use" android:textColor="@color/labmap_orange" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="@color/labmap_border" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <!-- FLOOR 4 CARDS -->
+            <LinearLayout
+                android:id="@+id/floor4Layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="24dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <!-- Lab D -->
+                <FrameLayout
+                    android:id="@+id/labDCard"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card_available">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Lab D" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="30 Workstations • Embedded Systems" android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_green" android:gravity="center" android:text="Available" android:textColor="@color/labmap_lime" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="#3B4C37" />
+                </FrameLayout>
+
+                <Space android:layout_width="1dp" android:layout_height="16dp" />
+
+                <!-- Lab 7 -->
+                <FrameLayout
+                    android:id="@+id/lab7Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card_available">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Lab 7" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="28 Workstations • Robotics &amp; IoT" android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_green" android:gravity="center" android:text="Available" android:textColor="@color/labmap_lime" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="#3B4C37" />
+                </FrameLayout>
+
+                <Space android:layout_width="1dp" android:layout_height="16dp" />
+
+                <!-- Lab 8 -->
+                <FrameLayout
+                    android:id="@+id/lab8Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:background="@drawable/bg_card">
+                    <TextView style="@style/LabMapText" android:layout_width="200dp" android:layout_height="35dp" android:layout_marginStart="20dp" android:layout_marginTop="24dp" android:text="Lab 8" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView style="@style/LabMapBody" android:layout_width="match_parent" android:layout_height="22dp" android:layout_marginStart="20dp" android:layout_marginTop="100dp" android:layout_marginEnd="20dp" android:text="25 Workstations • Free at 4:00 PM" android:textSize="13sp" />
+                    <TextView style="@style/LabMapText" android:layout_width="98dp" android:layout_height="28dp" android:layout_gravity="end|top" android:layout_marginTop="28dp" android:layout_marginEnd="20dp" android:background="@drawable/bg_badge_orange" android:gravity="center" android:text="In Use" android:textColor="@color/labmap_orange" android:textSize="11sp" android:textStyle="bold" />
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="20dp" android:layout_marginTop="78dp" android:layout_marginEnd="20dp" android:background="@color/labmap_border" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/view_bottom_nav" />
+</FrameLayout>

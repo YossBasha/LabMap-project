@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    android:background="@drawable/bg_card"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Header Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/subjectBadge"
+            style="@style/LabMapText"
+            android:layout_width="40dp"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_badge_green"
+            android:gravity="center"
+            android:text="CN"
+            android:textColor="@color/labmap_lime"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/subjectCodeText"
+                style="@style/LabMapBody"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="IT301 • Year 3"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/subjectNameText"
+                style="@style/LabMapText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Computer Networks"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/subjectDescriptionText"
+        style="@style/LabMapBody"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="OSI model, TCP/IP protocol stack, IP addressing, subnetting, routing protocols, and socket programming."
+        android:textSize="12sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="14dp"
+        android:background="@color/labmap_border" />
+
+    <TextView
+        style="@style/LabMapSection"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="ASSIGNED INSTRUCTORS &amp; TAs"
+        android:textSize="10sp" />
+
+    <!-- Container for Instructor Entries -->
+    <LinearLayout
+        android:id="@+id/instructorsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="vertical" />
+</LinearLayout>

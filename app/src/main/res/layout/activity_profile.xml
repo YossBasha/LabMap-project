@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_screen"
+    android:fillViewport="true"
+    android:scrollbars="none"
+    tools:ignore="HardcodedText">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="40dp">
+
+        <include layout="@layout/view_app_header" />
+
+        <TextView
+            android:id="@+id/backButton"
+            style="@style/LabMapTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="36dp"
+            android:layout_marginEnd="24dp"
+            android:text="← My profile" />
+
+        <TextView
+            style="@style/LabMapBody"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="24dp"
+            android:text="Your campus account, all in one place." />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="164dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="24dp"
+            android:background="@drawable/bg_card">
+
+            <TextView
+                android:id="@+id/accountTypeSectionText"
+                style="@style/LabMapSection"
+                android:layout_width="240dp"
+                android:layout_height="15dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="20dp"
+                android:letterSpacing="0"
+                android:text="STUDENT ACCOUNT" />
+
+            <TextView
+                android:id="@+id/instructorNameText"
+                style="@style/LabMapText"
+                android:layout_width="match_parent"
+                android:layout_height="35dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="48dp"
+                android:layout_marginEnd="20dp"
+                android:text="Student"
+                android:textSize="25sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/instructorEmailText"
+                style="@style/LabMapBody"
+                android:layout_width="match_parent"
+                android:layout_height="20dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="90dp"
+                android:layout_marginEnd="20dp"
+                android:text="student.y2@fci.kfs.edu.eg" />
+
+            <TextView
+                android:id="@+id/accountBadgeText"
+                style="@style/LabMapText"
+                android:layout_width="wrap_content"
+                android:layout_height="26dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="122dp"
+                android:background="@drawable/bg_badge_green"
+                android:gravity="center"
+                android:paddingHorizontal="12dp"
+                android:text="Year 2 • CS Sec2 • ID: 202401202"
+                android:textColor="@color/labmap_lime"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/profileCoursesSectionText"
+            style="@style/LabMapSection"
+            android:layout_width="match_parent"
+            android:layout_height="15dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="24dp"
+            android:letterSpacing="0"
+            android:text="ENROLLED SUBJECTS" />
+
+        <LinearLayout
+            android:id="@+id/profileCoursesContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="24dp"
+            android:orientation="vertical" />
+
+        <TextView
+            style="@style/LabMapSection"
+            android:layout_width="match_parent"
+            android:layout_height="15dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="24dp"
+            android:letterSpacing="0"
+            android:text="PREFERENCES" />
+
+        <FrameLayout
+            android:id="@+id/notificationContainer"
+            android:layout_width="match_parent"
+            android:layout_height="124dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="24dp"
+            android:background="@drawable/bg_card">
+
+            <TextView
+                style="@style/LabMapText"
+                android:layout_width="244dp"
+                android:layout_height="21dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="16dp"
+                android:text="Schedule alert updates"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/notificationStatusText"
+                style="@style/LabMapBody"
+                android:layout_width="244dp"
+                android:layout_height="17dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="41dp"
+                android:text="Schedule notifications enabled"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/notificationToggleBadge"
+                style="@style/LabMapText"
+                android:layout_width="54dp"
+                android:layout_height="28dp"
+                android:layout_gravity="end|top"
+                android:layout_marginTop="22dp"
+                android:layout_marginEnd="20dp"
+                android:background="@drawable/bg_badge_green"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:text="On"
+                android:textColor="@color/labmap_lime"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="74dp"
+                android:layout_marginEnd="20dp"
+                android:background="@color/labmap_border" />
+
+            <TextView
+                style="@style/LabMapBody"
+                android:layout_width="170dp"
+                android:layout_height="20dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="90dp"
+                android:text="Reminder lead time" />
+
+            <Spinner
+                android:id="@+id/reminderSpinner"
+                android:layout_width="156dp"
+                android:layout_height="32dp"
+                android:layout_gravity="end|top"
+                android:layout_marginTop="84dp"
+                android:layout_marginEnd="20dp"
+                android:background="@drawable/bg_field"
+                android:paddingStart="10dp"
+                android:popupBackground="@color/labmap_surface" />
+        </FrameLayout>
+
+        <Button
+            android:id="@+id/signOutButton"
+            style="@style/LabMapDangerButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="24dp"
+            android:text="SIGN OUT" />
+    </LinearLayout>
+</ScrollView>

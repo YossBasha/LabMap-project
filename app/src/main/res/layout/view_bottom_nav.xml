@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/bottomNavContainer"
+    android:layout_width="match_parent"
+    android:layout_height="64dp"
+    android:layout_gravity="bottom"
+    android:background="@color/labmap_surface"
+    android:baselineAligned="false"
+    android:elevation="12dp"
+    android:orientation="horizontal"
+    tools:ignore="HardcodedText">
+
+    <LinearLayout
+        android:id="@+id/navScheduleTab"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/navScheduleIcon"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:contentDescription="Schedule"
+            android:src="@drawable/ic_nav_schedule"
+            app:tint="@color/labmap_text_soft" />
+
+        <TextView
+            android:id="@+id/navScheduleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Schedule"
+            android:textColor="@color/labmap_text_soft"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/navDirectoryTab"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/navDirectoryIcon"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:contentDescription="Directory"
+            android:src="@drawable/ic_nav_directory"
+            app:tint="@color/labmap_text_soft" />
+
+        <TextView
+            android:id="@+id/navDirectoryText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Directory"
+            android:textColor="@color/labmap_text_soft"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/navInstructorsTab"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/navInstructorsIcon"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:contentDescription="Instructors"
+            android:src="@drawable/ic_nav_instructors"
+            app:tint="@color/labmap_text_soft" />
+
+        <TextView
+            android:id="@+id/navInstructorsText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Instructors"
+            android:textColor="@color/labmap_text_soft"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/navRequestsTab"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/navRequestsIcon"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:contentDescription="Requests"
+            android:src="@drawable/ic_nav_requests"
+            app:tint="@color/labmap_text_soft" />
+
+        <TextView
+            android:id="@+id/navRequestsText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Requests"
+            android:textColor="@color/labmap_text_soft"
+            android:textSize="11sp" />
+    </LinearLayout>
+</LinearLayout>
